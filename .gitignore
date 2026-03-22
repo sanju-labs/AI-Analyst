@@ -1,0 +1,39 @@
+# ═══════════════════════════════════
+# IntelliSync .gitignore
+# ═══════════════════════════════════
+
+# Environment & secrets — NEVER commit
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/cache/
+
+# Misc
+*.log
+*.tmp
